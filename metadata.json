@@ -1,0 +1,6 @@
+{
+  "name": "New York After Dark",
+  "description": "A hypermodern 2030 Web3 nightlife operating system for Manhattan's luxury penthouse clubbing, live event telemetry, and decentralized club curation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
